@@ -22,6 +22,9 @@ public class AppConstant {
 	
 	public static final String ACC_LOCKED="Your account locked/in-active";
 	
+	public static final String PWD_BODY_FILE="FORGOT_PWD_EMAIL_BODY.txt";
+	
+	public static final String RECOVER_SUB="Recover password";
 	
 	
 	

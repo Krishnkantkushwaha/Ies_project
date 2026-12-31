@@ -13,7 +13,6 @@ import org.springframework.web.bind.annotation.RestController;
 import ies.adminApi.dto.DashboardCardDto;
 import ies.adminApi.dto.LoginFormDto;
 import ies.adminApi.dto.UserAccountDto;
-import ies.adminApi.service.AccountService;
 import ies.adminApi.service.UserService;
 
 @RestController
@@ -22,10 +21,7 @@ public class UserRestController {
 
 	@Autowired
 	private UserService userServ;
-	
-	@Autowired
-	private AccountService accServ;
-	
+		
 	@PostMapping("/login")
 	public String login(@RequestBody LoginFormDto loginDto)
 	{
